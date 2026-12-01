@@ -71,7 +71,7 @@
 	phy-mode = "10gbase-r";
 	serdes-supply = <&reg_serdes_en>;
 	managed = "in-band-status";
-	status = "okay";
+	status = "disabled";
 };
 
 &netc_emdio {

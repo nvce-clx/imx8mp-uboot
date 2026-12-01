@@ -478,7 +478,7 @@
 };
 
 &usb3_dwc3 {
-	dr_mode = "host";
+	dr_mode = "peripheral";
 	snps,dis-u1-entry-quirk;
 	snps,dis-u2-entry-quirk;
 	status = "okay";
